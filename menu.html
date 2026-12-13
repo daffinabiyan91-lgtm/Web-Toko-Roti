@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu | Roti Manis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="menu">
+<header class="top"><div class="wrap">
+<a class="logo" href="index.html">Roti Manis</a>
+<nav aria-label="Navigasi utama"><ul>
+<li><a href="index.html">Beranda</a></li>
+<li><a href="menu.html" class="aktif">Menu</a></li>
+<li><a href="keranjang.html">Keranjang<span class="badge">0</span></a></li>
+</ul></nav></div></header>
+<main><section><div class="wrap">
+<h1>Menu roti dan kue</h1><p class="sub">Pilih varian dan jumlah, lalu tambahkan ke keranjang.</p>
+<div class="tools">
+<div role="group" aria-label="Filter kategori">
+<button type="button" class="chip on" data-kat="Semua" aria-pressed="true">Semua</button>
+<button type="button" class="chip" data-kat="Roti" aria-pressed="false">Roti</button>
+<button type="button" class="chip" data-kat="Kue" aria-pressed="false">Kue</button></div>
+<label for="cari" class="sr" style="position:absolute;left:-9999px">Cari produk</label>
+<input type="search" id="cari" placeholder="Cari produk, mis. brownies">
+</div>
+<div class="grid" id="katalog"></div>
+<p class="kosong" id="kosong" style="display:none">Produk tidak ditemukan. Coba kata kunci lain.</p>
+</div></section></main>
+<footer><div class="wrap"><p>&copy; 2026 Roti Manis. Buka setiap hari 24 Jam.</p></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

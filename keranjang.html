@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keranjang | Roti Manis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="keranjang">
+<header class="top"><div class="wrap">
+<a class="logo" href="index.html">Roti Manis</a>
+<nav aria-label="Navigasi utama"><ul>
+<li><a href="index.html">Beranda</a></li>
+<li><a href="menu.html">Menu</a></li>
+<li><a href="keranjang.html" class="aktif">Keranjang<span class="badge">0</span></a></li>
+</ul></nav></div></header>
+
+<main><section><div class="wrap">
+<h1>Keranjang</h1><p class="sub">Periksa pesananmu, lalu isi data untuk checkout.</p>
+<div id="sukses" class="sukses" role="status" hidden></div>
+
+<div class="layout">
+<div id="daftar"></div>
+
+<aside class="ringkas">
+<h2 style="font-size:1.4rem">Data pemesan</h2>
+<form id="form-pesan" novalidate>
+<div class="field"><label for="nama">Nama lengkap</label><input id="nama" type="text" autocomplete="name"><div class="err" id="e-nama" role="alert"></div></div>
+<div class="field"><label for="hp">Nomor HP</label><input id="hp" type="tel" placeholder="081234567890"><div class="err" id="e-hp" role="alert"></div></div>
+<div class="field"><label for="alamat">Alamat pengantaran</label><textarea id="alamat" rows="2"></textarea><div class="err" id="e-alamat" role="alert"></div></div>
+
+<fieldset class="field" style="border:0;padding:0">
+<legend style="font-weight:600;font-size:.9rem">Metode pembayaran</legend>
+<div class="radio">
+<label><input type="radio" name="bayar" value="Tunai" checked> Tunai</label>
+<label><input type="radio" name="bayar" value="Transfer"> Transfer</label>
+</div></fieldset>
+
+<div class="field" id="kotak-tunai">
+<label for="uang">Uang yang dibayarkan (Rp)</label>
+<input id="uang" type="number" min="0" step="1000" placeholder="contoh: 100000">
+<div class="err" id="e-uang" role="alert"></div>
+<div class="info" id="info-kembalian" role="status"></div>
+</div>
+
+<div class="field info" id="kotak-transfer" hidden>
+Transfer ke rekening:<br><strong id="rekening"></strong>
+</div>
+
+<dl><dt class="total">Total bayar</dt><dd class="total" id="r-total">Rp 0</dd></dl>
+<button class="btn" type="submit" style="width:100%">Buat pesanan</button>
+</form></aside>
+</div>
+</div></section></main>
+
+<footer><div class="wrap"><p>&copy; 2026 Roti Manis. Buka setiap hari 07.00 - 20.00.</p></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
